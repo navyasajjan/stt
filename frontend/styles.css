@@ -1,0 +1,193 @@
+/* frontend/styles.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #4a5568;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #718096;
+}
+
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    background: #f7fafc;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+#status {
+    color: #4a5568;
+}
+
+#session-status {
+    color: #718096;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.talk-button {
+    background: #48bb78;
+    color: white;
+}
+
+.talk-button:hover:not(:disabled) {
+    background: #38a169;
+    transform: translateY(-2px);
+}
+
+.talk-button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.talk-button:disabled {
+    background: #a0aec0;
+    cursor: not-allowed;
+}
+
+.stop-button {
+    background: #f56565;
+    color: white;
+}
+
+.stop-button:hover:not(:disabled) {
+    background: #e53e3e;
+    transform: translateY(-2px);
+}
+
+.stop-button:disabled {
+    background: #a0aec0;
+    cursor: not-allowed;
+}
+
+.transcript-container, .response-container, .history-container {
+    margin-bottom: 25px;
+    background: #f7fafc;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #4a5568;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.transcript, .response, .history {
+    min-height: 60px;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.history {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.message {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.user-message {
+    background: #ebf8ff;
+    text-align: right;
+}
+
+.ai-message {
+    background: #f0fff4;
+}
+
+.typing-indicator {
+    display: inline-block;
+}
+
+.typing-indicator span {
+    height: 8px;
+    width: 8px;
+    background: #4a5568;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+    animation: typing 1.5s infinite;
+}
+
+.typing-indicator span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typing {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    button {
+        width: 100%;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,51 @@
+<!-- frontend/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Voice Assistant</h1>
+            <p>Hold the button to talk, release to send</p>
+        </header>
+        
+        <div class="status-bar">
+            <div id="status">Ready to connect</div>
+            <div id="session-status">No active session</div>
+        </div>
+        
+        <div class="controls">
+            <button id="talk-btn" class="talk-button">
+                <span class="icon">🎤</span>
+                Hold to Talk
+            </button>
+            <button id="stop-btn" class="stop-button" disabled>
+                <span class="icon">⏹️</span>
+                Stop
+            </button>
+        </div>
+        
+        <div class="transcript-container">
+            <h2>Live Transcript</h2>
+            <div id="transcript" class="transcript"></div>
+        </div>
+        
+        <div class="response-container">
+            <h2>AI Response</h2>
+            <div id="response" class="response"></div>
+        </div>
+        
+        <div class="history-container">
+            <h2>Conversation History</h2>
+            <div id="history" class="history"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
